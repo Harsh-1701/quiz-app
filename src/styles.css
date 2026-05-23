@@ -98,3 +98,22 @@ button:hover {
 .score {
   margin-top: 20px;
 }
+
+.result-screen {
+  width: 500px;
+
+  background: #1e293b;
+
+  padding: 40px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.result-screen h2,
+.result-screen h3 {
+  margin-bottom: 20px;
+}
