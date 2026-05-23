@@ -59,3 +59,42 @@ button {
 button:hover {
   background: #2563eb;
 }
+
+.app,
+.quiz-card {
+  width: 500px;
+
+  background: #1e293b;
+
+  padding: 40px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.quiz-card h2 {
+  margin-bottom: 30px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.correct {
+  background: #22c55e !important;
+}
+
+.wrong {
+  background: #ef4444 !important;
+}
+
+.question-number,
+.score {
+  margin-top: 20px;
+}
